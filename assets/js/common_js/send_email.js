@@ -46,7 +46,7 @@ window.sendEmailDataToGitHub = async function() {
     return;
   }
 
-    const response = await fetch('https://api.github.com/repos/amandange7676-star/ogt411864/dispatches', {
+    const response = await fetch('https://api.github.com/repos/amandange7676-star/oten626365/dispatches', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
